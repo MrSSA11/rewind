@@ -1,7 +1,6 @@
 """Check the real model before you rely on it.
 
 Answers two questions:
-
   1. Is the model actually reachable, and what does it cost per call?
   2. Is the demo deterministic? The whole story depends on the model
      approving the refund when it reads the STALE policy and refusing when it
